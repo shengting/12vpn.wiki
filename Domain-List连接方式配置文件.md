@@ -5,16 +5,16 @@
 由于要访问大量国内网站，尤其是公司内网，“Domain List”连接方式比较适合我，麻烦之处在于列举所有需要科学上网的网站。
 所以记录如下。
 
-google.com
-google.com.hk
-google.com.jp
-gstatic.com
-googleusercontent.com
-youtube.com
-ytimg.com
-google-analytics.com
-ggpht.com
-facebook.com
-fbcdn.net
-twitter.com
-twimg.com
+	google.com
+	google.com.hk
+	google.com.jp
+	gstatic.com
+	googleusercontent.com
+	youtube.com
+	ytimg.com
+	google-analytics.com
+	ggpht.com
+	facebook.com
+	fbcdn.net
+	twitter.com
+	twimg.com
